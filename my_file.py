@@ -1,0 +1,12 @@
+# name = input('напишіть ваше імя :')
+# age = input('Напищіть ваш вік :')
+# location = input('напишіть ваше місто ')
+# print ('Ваше імя:',name)
+# print (f'Ваше імя: {name}')
+# a = int(input('Введіть перше число '))
+# b = int(input('Введіть друге число '))
+# c = (a+b)
+# print (c)
+a = 100
+a = str(a)
+print (type(a))
